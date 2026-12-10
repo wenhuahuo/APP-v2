@@ -2,7 +2,7 @@
 
 **Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure**
 
-[![ShipBenchv2 on Hugging Face](https://img.shields.io/badge/Dataset-ShipBenchv2-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/wenhuahuo/ShipBenchv2)
+[![arXiv paper 2612.11789](https://img.shields.io/badge/arXiv-2612.11789-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2612.11789) [![ShipBenchv2 on Hugging Face](https://img.shields.io/badge/Dataset-ShipBenchv2-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/wenhuahuo/ShipBenchv2)
 
 APPv2 is a research codebase for learning calm-water ship free-surface fields and wetted-hull pressure from geometry and operating conditions. Its primary model, **APP-OFormer**, combines APP adaptive patch tokenization with an OFormer backbone. APP converts dense free-surface and hull samples into compact geometry-aware tokens, while continuous coordinate decoders predict the five free-surface channels `eta`, `u`, `v`, `w`, and `p_rgh` together with wetted-surface `Cp`.
 
